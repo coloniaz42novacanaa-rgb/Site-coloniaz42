@@ -27,3 +27,7 @@
 h1,h2,h3,.hero-emblem strong{font-family:Montserrat,Inter,system-ui,sans-serif}
 h1,h2{font-weight:800;letter-spacing:-.01em}
 h3{font-weight:700}
+
+/* Ligação com o gestor: Área do associado */
+.member-access{margin-top:16px;font-size:.95rem}
+.member-access a{color:#7AC74F;font-weight:650;text-decoration:underline;text-underline-offset:4px}
