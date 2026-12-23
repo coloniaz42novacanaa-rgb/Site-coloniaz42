@@ -15,3 +15,10 @@
 @media(max-width:1100px){.hero-emblem{right:4%;width:270px}.hero-emblem img{width:155px;height:155px}nav{gap:14px}}
 @media(max-width:850px){.hero-emblem{opacity:.18;right:0;width:270px}.hero-emblem>span,.hero-emblem>strong{display:none}.hero-emblem img{width:230px;height:230px}.hero-shade{background:linear-gradient(90deg,#102e38,transparent)}.culture-grid article{padding:25px}}
 @media(max-width:640px){.hero-emblem{right:-90px;top:32%;opacity:.13}.hero-content{position:relative}.hero-shade{background:linear-gradient(90deg,#102e38,rgba(16,46,56,.3))}.culture-grid article{padding:25px}.shared-purpose{text-align:left;font-size:12px}.culture-copy .text-link{font-size:12px}}
+
+/* MVP digital 2026-12-23: três atividades, simpósio, projetos e notícias */
+.activities-grid{grid-template-columns:repeat(3,1fr)}
+.news-card{display:grid;grid-template-columns:.85fr 1.15fr;gap:34px;align-items:start}
+.news-card img{width:100%;height:100%;max-height:430px;object-fit:cover;border-radius:7px}
+.news-card .culture-copy{padding-top:6px}
+@media(max-width:850px){.activities-grid{grid-template-columns:1fr}.news-card{grid-template-columns:1fr}.news-card img{max-height:520px}}
